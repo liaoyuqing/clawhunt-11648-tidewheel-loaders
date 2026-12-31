@@ -50,3 +50,4 @@ npm run checks
 - Playground 参数面板要即时重算动画、更新 CSS 片段并可复制；
 - 性能预算（60 帧平均 ≤ 16.7ms）、动画属性白名单（仅 transform/opacity/stroke-dashoffset）、无第三方动画库；
 - 三档视口无溢出、390px 单列、对比度 ≥ 4.5:1、键盘可达与可见焦点、无 JS 兜底、数据源单一可被反作弊断言抓出。
+
