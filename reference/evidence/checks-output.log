@@ -1,0 +1,18 @@
+PASS V1 V1 {"count":6,"ids":["orbit","pulse","dash","wave","spokes","sweep"],"heights":[180,180,180,180,180,180]}
+PASS V2 V2 {"viewBoxes":["0 0 120 120"]}
+PASS V3 V3 {"rowGap":"16px","colGap":"16px","display":"grid"}
+PASS V4 V4 {"0":{"w":1440,"sw":1440,"cw":1440,"bodyW":1440},"1":{"w":820,"sw":820,"cw":820,"bodyW":820},"2":{"w":390,"sw":390,"cw":390,"bodyW":390}}
+PASS V5 V5 {"rows":[485,681,877,1073,1269,1465],"heights":[180,180,180,180,180,180]}
+PASS V6 V6 {"checked":77,"min":7.8,"lowest":"span.label \"速度\"","below":[],"belowCount":0,"contrast":{"checked":77,"min":7.8,"lowest":"span.label \"速度\"","below":[],"belowCount":0}}
+PASS F1 F1 {"orbit":{"durs":["1.2s"],"label":"1200ms"},"pulse":{"durs":["0.9s"],"label":"900ms"},"dash":{"durs":["1.5s, 1.5s"],"label":"1500ms"},"wave":{"durs":["0.8s"],"label":"800ms"},"spokes":{"durs":["1s"],"label":"1000ms"},"sweep":{"durs":["2s"],"label":"2000ms"},"durations":{"orbit":{"durs":["1.2s"],"label":"1200ms"},"pulse":{"durs":["0.9s"],"label":"900ms"},"dash":{"durs":["1.5s, 1.5s"],"label":"1500ms"},"wave":{"durs":["0.8s"],"label":"800ms"},"spokes":{"durs":["1s"],"label":"1000ms"},"sweep":{"durs":["2s"],"label":"2000ms"}}}
+PASS F2 F2 {"d2":{"orbit":{"durs":["0.6s"],"label":"1200ms"},"pulse":{"durs":["0.45s"],"label":"900ms"},"dash":{"durs":["0.75s, 0.75s"],"label":"1500ms"},"wave":{"durs":["0.4s"],"label":"800ms"},"spokes":{"durs":["0.5s"],"label":"1000ms"},"sweep":{"durs":["1s"],"label":"2000ms"}},"pressed2":"true","disp2":"2×","durations":{"orbit":{"durs":["0.6s"],"label":"1200ms"},"pulse":{"durs":["0.45s"],"label":"900ms"},"dash":{"durs":["0.75s, 0.75s"],"label":"1500ms"},"wave":{"durs":["0.4s"],"label":"800ms"},"spokes":{"durs":["0.5s"],"label":"1000ms"},"sweep":{"durs":["1s"],"label":"2000ms"}}}
+PASS F3 F3 {"orbit":{"durs":["2.4s"],"label":"1200ms"},"pulse":{"durs":["1.8s"],"label":"900ms"},"dash":{"durs":["3s, 3s"],"label":"1500ms"},"wave":{"durs":["1.6s"],"label":"800ms"},"spokes":{"durs":["2s"],"label":"1000ms"},"sweep":{"durs":["4s"],"label":"2000ms"},"durations":{"orbit":{"durs":["2.4s"],"label":"1200ms"},"pulse":{"durs":["1.8s"],"label":"900ms"},"dash":{"durs":["3s, 3s"],"label":"1500ms"},"wave":{"durs":["1.6s"],"label":"800ms"},"spokes":{"durs":["2s"],"label":"1000ms"},"sweep":{"durs":["4s"],"label":"2000ms"}}}
+PASS F4 F4 {"pauseAll":true,"pillPaused":["已暂停","已暂停","已暂停","已暂停","已暂停","已暂停"],"livePaused":"已暂停","pausePressed":"true"}
+PASS F5 F5 {"resumedLive":"已继续","resumedState":["running","running, running"]}
+PASS F6 F6+F7 {"sample":[["orbit",{"state":["paused"],"durs":["0s"],"delays":["0s"]}],["pulse",{"state":["paused"],"durs":["0s"],"delays":["0s"]}]],"redLive":"已停用动画","body":"reduced-motion","state":["paused"],"live":"已停用动画","manualReduced":[["orbit",{"state":["paused"],"durs":["0s"],"delays":["0s"]}],["pulse",{"state":["paused"],"durs":["0s"],"delays":["0s"]}]],"systemReduced":{"body":"reduced-motion","state":["paused"],"live":"已停用动画"}}
+PASS Q1 Q1 {"frames":60,"avg":16.67,"max":16.8,"min":16.6,"budget":16.7,"frame":{"frames":60,"avg":16.67,"max":16.8,"min":16.6}}
+PASS Q2 Q2 {"props":["transform","opacity","strokeDashoffset"]}
+PASS Q3 Q3 {"deps":["playwright","typescript","vite","vitest"],"hitBanned":[]}
+PASS Q4 Q4 {"consoleErrors":[],"errors":[]}
+PASS Q5 Q5 {"svgCount":6,"cards":6,"noScriptNotice":true,"nojs":{"svgCount":6,"cards":6,"noScriptNotice":true}}
+PASS Q6 Q6 {"defMap":{"orbit":1200,"pulse":900,"dash":1500,"wave":800,"spokes":1000,"sweep":2000},"attrMap":{"orbit":1200,"pulse":900,"dash":1500,"wave":800,"spokes":1000,"sweep":2000}}
