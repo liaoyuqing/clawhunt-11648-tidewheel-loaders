@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "title": "Tidewheel Loaders — acceptance checks (18 yes/no items)",
+  "howToRun": "cd reference && npm ci && npm run checks",
+  "categories": {
+    "visual": 6,
+    "functional": 6,
+    "quantitative": 6
+  },
+  "checks": [
+    {
+      "id": "V1",
+      "category": "visual",
+      "question": "首屏是否恰好 6 张加载器卡片，data-loader 依次为 orbit,pulse,dash,wave,spokes,sweep，且每张卡片高度 180px？",
+      "passWhen": "6 cards, ids in order, every height == 180",
+      "evidence": "reference/evidence/checks-results.json#V1"
+    },
+    {
+      "id": "V2",
+      "category": "visual",
+      "question": "6 个加载器 SVG 的 viewBox 是否均为 0 0 120 120？",
+      "passWhen": "unique viewBoxes == ['0 0 120 120']",
+      "evidence": "reference/evidence/checks-results.json#V2"
+    },
+    {
+      "id": "V3",
+      "category": "visual",
+      "question": "卡片网格的行/列 gap 是否均为 16px（display:grid）？",
+      "passWhen": "rowGap == 16px && colGap == 16px && display == grid",
+      "evidence": "reference/evidence/checks-results.json#V3"
+    },
+    {
+      "id": "V4",
+      "category": "visual",
+      "question": "1440、820、390 三档视口下是否均无横向溢出（scrollWidth ≤ clientWidth）？",
+      "passWhen": "all three viewports sw <= cw",
+      "evidence": "reference/evidence/checks-results.json#V4"
+    },
+    {
+      "id": "V5",
+      "category": "visual",
+      "question": "390px 时是否为单列（6 张卡片 top 严格递增、同 left）且每张高 180px？",
+      "passWhen": "rows increasing && same left && heights == 180",
+      "evidence": "reference/evidence/checks-results.json#V5"
+    },
+    {
+      "id": "V6",
+      "category": "visual",
+      "question": "深色主题下所有可见文本的对比度是否 ≥ 4.5:1（检查 ≥10 个文本元素且无低于阈值者）？",
+      "passWhen": "belowCount == 0 && checked > 10",
+      "evidence": "reference/evidence/checks-results.json#V6"
+    },
+    {
+      "id": "F1",
+      "category": "functional",
+      "question": "速度 1× 时 6 个加载器的 animationDuration 是否等于名义时长（1200/900/1500/800/1000/2000ms）？",
+      "passWhen": "all computed durations == nominal",
+      "evidence": "reference/evidence/checks-results.json#F1"
+    },
+    {
+      "id": "F2",
+      "category": "functional",
+      "question": "切到 2× 后 6 个 animationDuration 是否全部减半、显示文字为 2×、按钮 aria-pressed=true，且卡片时长文案仍显示名义值？",
+      "passWhen": "duration == nominal/2 && display 2× && aria-pressed true && label unchanged",
+      "evidence": "reference/evidence/checks-results.json#F2"
+    },
+    {
+      "id": "F3",
+      "category": "functional",
+      "question": "切到 0.5× 后 6 个 animationDuration 是否全部翻倍？",
+      "passWhen": "duration == nominal*2",
+      "evidence": "reference/evidence/checks-results.json#F3"
+    },
+    {
+      "id": "F4",
+      "category": "functional",
+      "question": "点击暂停后所有卡片动画计算样式 animationPlayState 是否为 paused、6 个 pill 是否全部「已暂停」、状态区是否播报「已暂停」且 aria-pressed=true？",
+      "passWhen": "all paused && pills 已暂停 && live 已暂停 && pressed true",
+      "evidence": "reference/evidence/checks-results.json#F4 + screens/state-paused-1440.png"
+    },
+    {
+      "id": "F5",
+      "category": "functional",
+      "question": "再次点击继续后动画是否恢复 running、状态区播报「已继续」、pill 回到「运行中」？",
+      "passWhen": "all running && live 已继续 && pills 运行中",
+      "evidence": "reference/evidence/checks-results.json#F5"
+    },
+    {
+      "id": "F6",
+      "category": "functional",
+      "question": "开启 reduced-motion 后所有动画是否 paused 且 animationDuration 与 animationDelay 均为 0s，状态区显示「已停用动画」；系统 prefers-reduced-motion: reduce 时是否自动停用且无需手点？",
+      "passWhen": "all paused && dur 0s && delay 0s && live 已停用动画 && system reduce auto",
+      "evidence": "reference/evidence/checks-results.json#F6 + screens/state-reduced-1440.png"
+    },
+    {
+      "id": "Q1",
+      "category": "quantitative",
+      "question": "6 个动画同时运行时，requestAnimationFrame 连续 60 帧平均帧间隔是否 ≤ 16.7ms？",
+      "passWhen": "avg <= 16.7ms",
+      "evidence": "reference/evidence/checks-results.json#Q1 (measured.frame.avg)"
+    },
+    {
+      "id": "Q2",
+      "category": "quantitative",
+      "question": "页面所有动画关键帧属性是否仅限 transform / opacity / strokeDashoffset（不触发重排）？",
+      "passWhen": "props subset of allowed && non-empty",
+      "evidence": "reference/evidence/checks-results.json#Q2 (measured.props)"
+    },
+    {
+      "id": "Q3",
+      "category": "quantitative",
+      "question": "package.json 中是否无任何第三方动画库依赖（gsap/anime/lottie/framer-motion/motion/popmotion 等）？",
+      "passWhen": "hitBanned == []",
+      "evidence": "reference/evidence/checks-results.json#Q3 (measured.deps, measured.hitBanned)"
+    },
+    {
+      "id": "Q4",
+      "category": "quantitative",
+      "question": "全流程是否 0 console error 且 0 pageerror？",
+      "passWhen": "both arrays empty",
+      "evidence": "reference/evidence/checks-results.json#Q4"
+    },
+    {
+      "id": "Q5",
+      "category": "quantitative",
+      "question": "禁用 JavaScript 时，静态兜底页 static-fallback.html 是否仍显示 6 个 SVG 图形（非白屏）？",
+      "passWhen": "svgCount == 6 && cards == 6",
+      "evidence": "reference/evidence/checks-results.json#Q5 + screens/state-nojs-fallback-1440.png"
+    },
+    {
+      "id": "Q6",
+      "category": "quantitative",
+      "question": "页面 6 个 svg[data-loader] 的 data-duration 是否与 assets/loaders.json 完全一致（数据源单一，改一个值页面即变）？",
+      "passWhen": "attrMap == defMap",
+      "evidence": "reference/evidence/checks-results.json#Q6 (measured.defMap, measured.attrMap)"
+    }
+  ],
+  "supplementaryAssertions": "scripts/run-checks.mjs also records supporting assertions: V7 (single h1), A1 (aria-label/live-region/data attrs), A2 (Tab reaches 6 replay buttons), A3 (focus-visible outline >= 2px), F7 (system reduced-motion auto), F8–F17 (Playground loader/duration/easing/color/custom-color/iterations/pause-scope/replay/copy/theme light/dark). These are extra evidence for the 18 items, not separate rubric ids."
+}

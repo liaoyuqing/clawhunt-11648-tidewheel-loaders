@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "loaders": [
+    {
+      "id": "orbit",
+      "name": "Orbit",
+      "duration": 1200,
+      "easing": "linear",
+      "color": "#3DDC97",
+      "viewBox": "0 0 120 120",
+      "geometry": {
+        "orbitRadius": 60,
+        "dots": 3,
+        "dotRadius": 6
+      }
+    },
+    {
+      "id": "pulse",
+      "name": "Pulse",
+      "duration": 900,
+      "easing": "ease-in",
+      "color": "#5AA9FF",
+      "viewBox": "0 0 120 120",
+      "geometry": {
+        "rings": 3,
+        "from": 0.6,
+        "to": 1
+      }
+    },
+    {
+      "id": "dash",
+      "name": "Dash",
+      "duration": 1500,
+      "easing": "cubic-bezier(0.4,0,0.2,1)",
+      "color": "#FFB454",
+      "viewBox": "0 0 120 120",
+      "geometry": {
+        "radius": 48,
+        "strokeWidth": 8,
+        "dashArray": [
+          14,
+          22
+        ]
+      }
+    },
+    {
+      "id": "wave",
+      "name": "Wave",
+      "duration": 800,
+      "easing": "ease-in",
+      "color": "#FF6B6B",
+      "viewBox": "0 0 120 120",
+      "geometry": {
+        "bars": 5,
+        "staggerMs": 80,
+        "amplitude": 0.3
+      }
+    },
+    {
+      "id": "spokes",
+      "name": "Spokes",
+      "duration": 1000,
+      "easing": "linear",
+      "color": "#B69CFF",
+      "viewBox": "0 0 120 120",
+      "geometry": {
+        "spokes": 8,
+        "activeWindow": 0.25
+      }
+    },
+    {
+      "id": "sweep",
+      "name": "Sweep",
+      "duration": 2000,
+      "easing": "linear",
+      "color": "#3DDC97",
+      "viewBox": "0 0 120 120",
+      "geometry": {
+        "sectorAngle": 90,
+        "radius": 46
+      }
+    }
+  ]
+}

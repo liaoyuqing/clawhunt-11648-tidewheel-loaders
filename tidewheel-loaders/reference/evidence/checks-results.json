@@ -1,0 +1,1243 @@
+{
+  "generatedAt": "2026-12-31T16:51:13.918Z",
+  "rubricTotal": 18,
+  "rubricPassed": 18,
+  "rubricFailed": 0,
+  "results": [
+    {
+      "id": "V1",
+      "category": "visual",
+      "status": "pass",
+      "rawIds": [
+        "V1"
+      ],
+      "note": "V1:pass",
+      "measured": {
+        "count": 6,
+        "ids": [
+          "orbit",
+          "pulse",
+          "dash",
+          "wave",
+          "spokes",
+          "sweep"
+        ],
+        "heights": [
+          180,
+          180,
+          180,
+          180,
+          180,
+          180
+        ]
+      }
+    },
+    {
+      "id": "V2",
+      "category": "visual",
+      "status": "pass",
+      "rawIds": [
+        "V2"
+      ],
+      "note": "V2:pass",
+      "measured": {
+        "viewBoxes": [
+          "0 0 120 120"
+        ]
+      }
+    },
+    {
+      "id": "V3",
+      "category": "visual",
+      "status": "pass",
+      "rawIds": [
+        "V3"
+      ],
+      "note": "V3:pass",
+      "measured": {
+        "rowGap": "16px",
+        "colGap": "16px",
+        "display": "grid"
+      }
+    },
+    {
+      "id": "V4",
+      "category": "visual",
+      "status": "pass",
+      "rawIds": [
+        "V4"
+      ],
+      "note": "V4:pass",
+      "measured": {
+        "0": {
+          "w": 1440,
+          "sw": 1440,
+          "cw": 1440,
+          "bodyW": 1440
+        },
+        "1": {
+          "w": 820,
+          "sw": 820,
+          "cw": 820,
+          "bodyW": 820
+        },
+        "2": {
+          "w": 390,
+          "sw": 390,
+          "cw": 390,
+          "bodyW": 390
+        }
+      }
+    },
+    {
+      "id": "V5",
+      "category": "visual",
+      "status": "pass",
+      "rawIds": [
+        "V5"
+      ],
+      "note": "V5:pass",
+      "measured": {
+        "rows": [
+          485,
+          681,
+          877,
+          1073,
+          1269,
+          1465
+        ],
+        "heights": [
+          180,
+          180,
+          180,
+          180,
+          180,
+          180
+        ]
+      }
+    },
+    {
+      "id": "V6",
+      "category": "visual",
+      "status": "pass",
+      "rawIds": [
+        "V6"
+      ],
+      "note": "V6:pass",
+      "measured": {
+        "checked": 77,
+        "min": 7.8,
+        "lowest": "span.label \"速度\"",
+        "below": [],
+        "belowCount": 0,
+        "contrast": {
+          "checked": 77,
+          "min": 7.8,
+          "lowest": "span.label \"速度\"",
+          "below": [],
+          "belowCount": 0
+        }
+      }
+    },
+    {
+      "id": "F1",
+      "category": "functional",
+      "status": "pass",
+      "rawIds": [
+        "F1"
+      ],
+      "note": "F1:pass",
+      "measured": {
+        "orbit": {
+          "durs": [
+            "1.2s"
+          ],
+          "label": "1200ms"
+        },
+        "pulse": {
+          "durs": [
+            "0.9s"
+          ],
+          "label": "900ms"
+        },
+        "dash": {
+          "durs": [
+            "1.5s, 1.5s"
+          ],
+          "label": "1500ms"
+        },
+        "wave": {
+          "durs": [
+            "0.8s"
+          ],
+          "label": "800ms"
+        },
+        "spokes": {
+          "durs": [
+            "1s"
+          ],
+          "label": "1000ms"
+        },
+        "sweep": {
+          "durs": [
+            "2s"
+          ],
+          "label": "2000ms"
+        },
+        "durations": {
+          "orbit": {
+            "durs": [
+              "1.2s"
+            ],
+            "label": "1200ms"
+          },
+          "pulse": {
+            "durs": [
+              "0.9s"
+            ],
+            "label": "900ms"
+          },
+          "dash": {
+            "durs": [
+              "1.5s, 1.5s"
+            ],
+            "label": "1500ms"
+          },
+          "wave": {
+            "durs": [
+              "0.8s"
+            ],
+            "label": "800ms"
+          },
+          "spokes": {
+            "durs": [
+              "1s"
+            ],
+            "label": "1000ms"
+          },
+          "sweep": {
+            "durs": [
+              "2s"
+            ],
+            "label": "2000ms"
+          }
+        }
+      }
+    },
+    {
+      "id": "F2",
+      "category": "functional",
+      "status": "pass",
+      "rawIds": [
+        "F2"
+      ],
+      "note": "F2:pass",
+      "measured": {
+        "d2": {
+          "orbit": {
+            "durs": [
+              "0.6s"
+            ],
+            "label": "1200ms"
+          },
+          "pulse": {
+            "durs": [
+              "0.45s"
+            ],
+            "label": "900ms"
+          },
+          "dash": {
+            "durs": [
+              "0.75s, 0.75s"
+            ],
+            "label": "1500ms"
+          },
+          "wave": {
+            "durs": [
+              "0.4s"
+            ],
+            "label": "800ms"
+          },
+          "spokes": {
+            "durs": [
+              "0.5s"
+            ],
+            "label": "1000ms"
+          },
+          "sweep": {
+            "durs": [
+              "1s"
+            ],
+            "label": "2000ms"
+          }
+        },
+        "pressed2": "true",
+        "disp2": "2×",
+        "durations": {
+          "orbit": {
+            "durs": [
+              "0.6s"
+            ],
+            "label": "1200ms"
+          },
+          "pulse": {
+            "durs": [
+              "0.45s"
+            ],
+            "label": "900ms"
+          },
+          "dash": {
+            "durs": [
+              "0.75s, 0.75s"
+            ],
+            "label": "1500ms"
+          },
+          "wave": {
+            "durs": [
+              "0.4s"
+            ],
+            "label": "800ms"
+          },
+          "spokes": {
+            "durs": [
+              "0.5s"
+            ],
+            "label": "1000ms"
+          },
+          "sweep": {
+            "durs": [
+              "1s"
+            ],
+            "label": "2000ms"
+          }
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "category": "functional",
+      "status": "pass",
+      "rawIds": [
+        "F3"
+      ],
+      "note": "F3:pass",
+      "measured": {
+        "orbit": {
+          "durs": [
+            "2.4s"
+          ],
+          "label": "1200ms"
+        },
+        "pulse": {
+          "durs": [
+            "1.8s"
+          ],
+          "label": "900ms"
+        },
+        "dash": {
+          "durs": [
+            "3s, 3s"
+          ],
+          "label": "1500ms"
+        },
+        "wave": {
+          "durs": [
+            "1.6s"
+          ],
+          "label": "800ms"
+        },
+        "spokes": {
+          "durs": [
+            "2s"
+          ],
+          "label": "1000ms"
+        },
+        "sweep": {
+          "durs": [
+            "4s"
+          ],
+          "label": "2000ms"
+        },
+        "durations": {
+          "orbit": {
+            "durs": [
+              "2.4s"
+            ],
+            "label": "1200ms"
+          },
+          "pulse": {
+            "durs": [
+              "1.8s"
+            ],
+            "label": "900ms"
+          },
+          "dash": {
+            "durs": [
+              "3s, 3s"
+            ],
+            "label": "1500ms"
+          },
+          "wave": {
+            "durs": [
+              "1.6s"
+            ],
+            "label": "800ms"
+          },
+          "spokes": {
+            "durs": [
+              "2s"
+            ],
+            "label": "1000ms"
+          },
+          "sweep": {
+            "durs": [
+              "4s"
+            ],
+            "label": "2000ms"
+          }
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "category": "functional",
+      "status": "pass",
+      "rawIds": [
+        "F4"
+      ],
+      "note": "F4:pass",
+      "measured": {
+        "pauseAll": true,
+        "pillPaused": [
+          "已暂停",
+          "已暂停",
+          "已暂停",
+          "已暂停",
+          "已暂停",
+          "已暂停"
+        ],
+        "livePaused": "已暂停",
+        "pausePressed": "true"
+      }
+    },
+    {
+      "id": "F5",
+      "category": "functional",
+      "status": "pass",
+      "rawIds": [
+        "F5"
+      ],
+      "note": "F5:pass",
+      "measured": {
+        "resumedLive": "已继续",
+        "resumedState": [
+          "running",
+          "running, running"
+        ]
+      }
+    },
+    {
+      "id": "F6",
+      "category": "functional",
+      "status": "pass",
+      "rawIds": [
+        "F6",
+        "F7"
+      ],
+      "note": "F6:pass,F7:pass",
+      "measured": {
+        "sample": [
+          [
+            "orbit",
+            {
+              "state": [
+                "paused"
+              ],
+              "durs": [
+                "0s"
+              ],
+              "delays": [
+                "0s"
+              ]
+            }
+          ],
+          [
+            "pulse",
+            {
+              "state": [
+                "paused"
+              ],
+              "durs": [
+                "0s"
+              ],
+              "delays": [
+                "0s"
+              ]
+            }
+          ]
+        ],
+        "redLive": "已停用动画",
+        "body": "reduced-motion",
+        "state": [
+          "paused"
+        ],
+        "live": "已停用动画",
+        "manualReduced": [
+          [
+            "orbit",
+            {
+              "state": [
+                "paused"
+              ],
+              "durs": [
+                "0s"
+              ],
+              "delays": [
+                "0s"
+              ]
+            }
+          ],
+          [
+            "pulse",
+            {
+              "state": [
+                "paused"
+              ],
+              "durs": [
+                "0s"
+              ],
+              "delays": [
+                "0s"
+              ]
+            }
+          ]
+        ],
+        "systemReduced": {
+          "body": "reduced-motion",
+          "state": [
+            "paused"
+          ],
+          "live": "已停用动画"
+        }
+      }
+    },
+    {
+      "id": "Q1",
+      "category": "quantitative",
+      "status": "pass",
+      "rawIds": [
+        "Q1"
+      ],
+      "note": "Q1:pass",
+      "measured": {
+        "frames": 60,
+        "avg": 16.67,
+        "max": 16.8,
+        "min": 16.6,
+        "budget": 16.7,
+        "frame": {
+          "frames": 60,
+          "avg": 16.67,
+          "max": 16.8,
+          "min": 16.6
+        }
+      }
+    },
+    {
+      "id": "Q2",
+      "category": "quantitative",
+      "status": "pass",
+      "rawIds": [
+        "Q2"
+      ],
+      "note": "Q2:pass",
+      "measured": {
+        "props": [
+          "transform",
+          "opacity",
+          "strokeDashoffset"
+        ]
+      }
+    },
+    {
+      "id": "Q3",
+      "category": "quantitative",
+      "status": "pass",
+      "rawIds": [
+        "Q3"
+      ],
+      "note": "Q3:pass",
+      "measured": {
+        "deps": [
+          "playwright",
+          "typescript",
+          "vite",
+          "vitest"
+        ],
+        "hitBanned": []
+      }
+    },
+    {
+      "id": "Q4",
+      "category": "quantitative",
+      "status": "pass",
+      "rawIds": [
+        "Q4"
+      ],
+      "note": "Q4:pass",
+      "measured": {
+        "consoleErrors": [],
+        "errors": []
+      }
+    },
+    {
+      "id": "Q5",
+      "category": "quantitative",
+      "status": "pass",
+      "rawIds": [
+        "Q5"
+      ],
+      "note": "Q5:pass",
+      "measured": {
+        "svgCount": 6,
+        "cards": 6,
+        "noScriptNotice": true,
+        "nojs": {
+          "svgCount": 6,
+          "cards": 6,
+          "noScriptNotice": true
+        }
+      }
+    },
+    {
+      "id": "Q6",
+      "category": "quantitative",
+      "status": "pass",
+      "rawIds": [
+        "Q6"
+      ],
+      "note": "Q6:pass",
+      "measured": {
+        "defMap": {
+          "orbit": 1200,
+          "pulse": 900,
+          "dash": 1500,
+          "wave": 800,
+          "spokes": 1000,
+          "sweep": 2000
+        },
+        "attrMap": {
+          "orbit": 1200,
+          "pulse": 900,
+          "dash": 1500,
+          "wave": 800,
+          "spokes": 1000,
+          "sweep": 2000
+        }
+      }
+    }
+  ],
+  "supplementary": [
+    {
+      "id": "V1",
+      "name": "首屏 6 张卡片 data-loader 顺序与名称齐全、卡片高 180",
+      "status": "pass",
+      "measured": {
+        "count": 6,
+        "ids": [
+          "orbit",
+          "pulse",
+          "dash",
+          "wave",
+          "spokes",
+          "sweep"
+        ],
+        "heights": [
+          180,
+          180,
+          180,
+          180,
+          180,
+          180
+        ]
+      }
+    },
+    {
+      "id": "V2",
+      "name": "每个 SVG viewBox=0 0 120 120 且含几何图形",
+      "status": "pass",
+      "measured": {
+        "viewBoxes": [
+          "0 0 120 120"
+        ]
+      }
+    },
+    {
+      "id": "V3",
+      "name": "卡片网格 gap 行/列均为 16px",
+      "status": "pass",
+      "measured": {
+        "rowGap": "16px",
+        "colGap": "16px",
+        "display": "grid"
+      }
+    },
+    {
+      "id": "V4",
+      "name": "1440/820/390 无横向溢出",
+      "status": "pass",
+      "measured": [
+        {
+          "w": 1440,
+          "sw": 1440,
+          "cw": 1440,
+          "bodyW": 1440
+        },
+        {
+          "w": 820,
+          "sw": 820,
+          "cw": 820,
+          "bodyW": 820
+        },
+        {
+          "w": 390,
+          "sw": 390,
+          "cw": 390,
+          "bodyW": 390
+        }
+      ]
+    },
+    {
+      "id": "V5",
+      "name": "390px 单列且卡片高 180",
+      "status": "pass",
+      "measured": {
+        "rows": [
+          485,
+          681,
+          877,
+          1073,
+          1269,
+          1465
+        ],
+        "heights": [
+          180,
+          180,
+          180,
+          180,
+          180,
+          180
+        ]
+      }
+    },
+    {
+      "id": "V6",
+      "name": "可见文本对比度 ≥ 4.5:1（深色主题）",
+      "status": "pass",
+      "measured": {
+        "checked": 77,
+        "min": 7.8,
+        "lowest": "span.label \"速度\"",
+        "below": [],
+        "belowCount": 0
+      }
+    },
+    {
+      "id": "V7",
+      "name": "恰好一个 h1",
+      "status": "pass",
+      "measured": {
+        "h1": 1,
+        "heads": [
+          "1:Tidewheel Loaders",
+          "2:全局控制速度、暂停与 reduced-motio",
+          "2:加载器6 个 SVG 加载器，卡片含名称、时长、",
+          "3:Orbit",
+          "3:Pulse",
+          "3:Dash",
+          "3:Wave",
+          "3:Spokes",
+          "3:Sweep",
+          "2:Playground调参并复制 CSS 片段"
+        ]
+      }
+    },
+    {
+      "id": "A1",
+      "name": "aria-label 以「加载动画：」开头，状态区 role=status aria-live=polite，data-duration 与名义时长一致",
+      "status": "pass",
+      "measured": {
+        "live": {
+          "role": "status",
+          "live": "polite"
+        },
+        "labels": [
+          "加载动画：Orbit",
+          "加载动画：Pulse",
+          "加载动画：Dash",
+          "加载动画：Wave",
+          "加载动画：Spokes",
+          "加载动画：Sweep"
+        ],
+        "durAttrs": [
+          "1200",
+          "900",
+          "1500",
+          "800",
+          "1000",
+          "2000"
+        ]
+      }
+    },
+    {
+      "id": "A2",
+      "name": "Tab 可达 6 张卡片单独重播按钮与全局按钮",
+      "status": "pass",
+      "measured": {
+        "focusOrder": [
+          "theme-toggle",
+          "speed-btn",
+          "speed-btn",
+          "speed-btn",
+          "pause-toggle",
+          "reduced-toggle",
+          "replay:orbit",
+          "replay:pulse",
+          "replay:dash",
+          "replay:wave",
+          "replay:spokes",
+          "replay:sweep",
+          "pg-loader",
+          "pg-duration"
+        ]
+      }
+    },
+    {
+      "id": "A3",
+      "name": "键盘焦点可见 outline ≥ 2px",
+      "status": "pass",
+      "measured": {
+        "outlineStyle": "solid",
+        "outlineWidth": "3px",
+        "matches": true
+      }
+    },
+    {
+      "id": "F1",
+      "name": "1× 时 animationDuration 等于名义时长",
+      "status": "pass",
+      "measured": {
+        "orbit": {
+          "durs": [
+            "1.2s"
+          ],
+          "label": "1200ms"
+        },
+        "pulse": {
+          "durs": [
+            "0.9s"
+          ],
+          "label": "900ms"
+        },
+        "dash": {
+          "durs": [
+            "1.5s, 1.5s"
+          ],
+          "label": "1500ms"
+        },
+        "wave": {
+          "durs": [
+            "0.8s"
+          ],
+          "label": "800ms"
+        },
+        "spokes": {
+          "durs": [
+            "1s"
+          ],
+          "label": "1000ms"
+        },
+        "sweep": {
+          "durs": [
+            "2s"
+          ],
+          "label": "2000ms"
+        }
+      }
+    },
+    {
+      "id": "F2",
+      "name": "2× 全部 animationDuration 减半、显示 2× 且按钮 aria-pressed=true、时长文案仍为名义值",
+      "status": "pass",
+      "measured": {
+        "d2": {
+          "orbit": {
+            "durs": [
+              "0.6s"
+            ],
+            "label": "1200ms"
+          },
+          "pulse": {
+            "durs": [
+              "0.45s"
+            ],
+            "label": "900ms"
+          },
+          "dash": {
+            "durs": [
+              "0.75s, 0.75s"
+            ],
+            "label": "1500ms"
+          },
+          "wave": {
+            "durs": [
+              "0.4s"
+            ],
+            "label": "800ms"
+          },
+          "spokes": {
+            "durs": [
+              "0.5s"
+            ],
+            "label": "1000ms"
+          },
+          "sweep": {
+            "durs": [
+              "1s"
+            ],
+            "label": "2000ms"
+          }
+        },
+        "pressed2": "true",
+        "disp2": "2×"
+      }
+    },
+    {
+      "id": "F3",
+      "name": "0.5× 全部 animationDuration 翻倍",
+      "status": "pass",
+      "measured": {
+        "orbit": {
+          "durs": [
+            "2.4s"
+          ],
+          "label": "1200ms"
+        },
+        "pulse": {
+          "durs": [
+            "1.8s"
+          ],
+          "label": "900ms"
+        },
+        "dash": {
+          "durs": [
+            "3s, 3s"
+          ],
+          "label": "1500ms"
+        },
+        "wave": {
+          "durs": [
+            "1.6s"
+          ],
+          "label": "800ms"
+        },
+        "spokes": {
+          "durs": [
+            "2s"
+          ],
+          "label": "1000ms"
+        },
+        "sweep": {
+          "durs": [
+            "4s"
+          ],
+          "label": "2000ms"
+        }
+      }
+    },
+    {
+      "id": "F4",
+      "name": "暂停后所有动画 paused、pill 全部已暂停、状态区播报已暂停、aria-pressed=true",
+      "status": "pass",
+      "measured": {
+        "pauseAll": true,
+        "pillPaused": [
+          "已暂停",
+          "已暂停",
+          "已暂停",
+          "已暂停",
+          "已暂停",
+          "已暂停"
+        ],
+        "livePaused": "已暂停",
+        "pausePressed": "true"
+      }
+    },
+    {
+      "id": "F5",
+      "name": "继续后 running 且播报已继续、pill 回到运行中",
+      "status": "pass",
+      "measured": {
+        "resumedLive": "已继续",
+        "resumedState": [
+          "running",
+          "running, running"
+        ]
+      }
+    },
+    {
+      "id": "F6",
+      "name": "reduced-motion 开启后动画 paused 且时长/延迟 0s、状态区显示已停用动画",
+      "status": "pass",
+      "measured": {
+        "sample": [
+          [
+            "orbit",
+            {
+              "state": [
+                "paused"
+              ],
+              "durs": [
+                "0s"
+              ],
+              "delays": [
+                "0s"
+              ]
+            }
+          ],
+          [
+            "pulse",
+            {
+              "state": [
+                "paused"
+              ],
+              "durs": [
+                "0s"
+              ],
+              "delays": [
+                "0s"
+              ]
+            }
+          ]
+        ],
+        "redLive": "已停用动画"
+      }
+    },
+    {
+      "id": "F7",
+      "name": "系统 prefers-reduced-motion: reduce 时自动停用",
+      "status": "pass",
+      "measured": {
+        "body": "reduced-motion",
+        "state": [
+          "paused"
+        ],
+        "live": "已停用动画"
+      }
+    },
+    {
+      "id": "F8",
+      "name": "Playground 改加载器与时长（→2000ms）即时更新片段与动画",
+      "status": "pass",
+      "measured": {
+        "pgLoader": "pulse",
+        "pgDur": {
+          "snip": ".loader {\n  animation-duration: 2000ms;\n  animation-timing-function: linear;\n  animation-iteration-count: infinite;\n  color: #3DDC97;\n}",
+          "dur": [
+            "2s"
+          ],
+          "caption": "Pulse · 2000ms · linear · infinite"
+        }
+      }
+    },
+    {
+      "id": "F9",
+      "name": "Playground 改缓动 ease-in 更新片段与计算样式",
+      "status": "pass",
+      "measured": {
+        "snip": ".loader {\n  animation-duration: 2000ms;\n  animation-timing-function: ease-in;\n  animation-iteration-count: infinite;\n  color: #3DDC97;\n}",
+        "es": [
+          "ease-in"
+        ]
+      }
+    },
+    {
+      "id": "F10",
+      "name": "Playground 选颜色预设 #FF6B6B 更新片段与计算颜色",
+      "status": "pass",
+      "measured": {
+        "snip": ".loader {\n  animation-duration: 2000ms;\n  animation-timing-function: ease-in;\n  animation-iteration-count: infinite;\n  color: #FF6B6B;\n}",
+        "col": [
+          "rgb(255, 107, 107)"
+        ]
+      }
+    },
+    {
+      "id": "F11",
+      "name": "Playground 自定义颜色 #123456 生效",
+      "status": "pass",
+      "measured": {
+        "snip": ".loader {\n  animation-duration: 2000ms;\n  animation-timing-function: ease-in;\n  animation-iteration-count: infinite;\n  color: #123456;\n}",
+        "col": [
+          "rgb(18, 52, 86)"
+        ]
+      }
+    },
+    {
+      "id": "F12",
+      "name": "Playground 循环次数 3 生效",
+      "status": "pass",
+      "measured": {
+        "snip": ".loader {\n  animation-duration: 2000ms;\n  animation-timing-function: ease-in;\n  animation-iteration-count: 3;\n  color: #123456;\n}",
+        "ic": [
+          "3"
+        ]
+      }
+    },
+    {
+      "id": "F13",
+      "name": "Playground 暂停只影响 Playground，6 张卡片仍 running",
+      "status": "pass",
+      "measured": {
+        "stage": [
+          "paused"
+        ],
+        "cards": [
+          "running",
+          "running, running"
+        ]
+      }
+    },
+    {
+      "id": "F14",
+      "name": "单独重播按钮把该卡片动画 currentTime 归零",
+      "status": "pass",
+      "measured": {
+        "before": 6533,
+        "after": 17
+      }
+    },
+    {
+      "id": "F15",
+      "name": "复制代码 2 秒内显示已复制并随后恢复",
+      "status": "pass",
+      "measured": {
+        "copyText": "已复制",
+        "copyAfter": "复制代码"
+      }
+    },
+    {
+      "id": "F16",
+      "name": "主题切换写入 tidewheel-theme 并刷新后保持浅色",
+      "status": "pass",
+      "measured": {
+        "theme1": {
+          "attr": "light",
+          "stored": "light",
+          "bodyBg": "rgb(244, 247, 251)"
+        },
+        "theme2": {
+          "attr": "light",
+          "stored": "light",
+          "bodyBg": "rgb(244, 247, 251)",
+          "btn": "切换为深色"
+        }
+      }
+    },
+    {
+      "id": "F17",
+      "name": "切回深色并持久化",
+      "status": "pass",
+      "measured": {
+        "theme3": {
+          "attr": "dark",
+          "stored": "dark"
+        },
+        "contrastLight": {
+          "bg": "rgb(244, 247, 251)",
+          "color": "rgb(15, 27, 45)"
+        }
+      }
+    },
+    {
+      "id": "Q1",
+      "name": "60 帧平均帧间隔 ≤ 16.7ms（6 个动画同时运行）",
+      "status": "pass",
+      "measured": {
+        "frames": 60,
+        "avg": 16.67,
+        "max": 16.8,
+        "min": 16.6,
+        "budget": 16.7
+      }
+    },
+    {
+      "id": "Q2",
+      "name": "动画只驱动 transform/opacity/stroke-dashoffset（不触发重排）",
+      "status": "pass",
+      "measured": {
+        "props": [
+          "transform",
+          "opacity",
+          "strokeDashoffset"
+        ]
+      }
+    },
+    {
+      "id": "Q3",
+      "name": "无第三方动画库依赖",
+      "status": "pass",
+      "measured": {
+        "deps": [
+          "playwright",
+          "typescript",
+          "vite",
+          "vitest"
+        ],
+        "hitBanned": []
+      }
+    },
+    {
+      "id": "Q4",
+      "name": "全程 0 console error / 0 pageerror",
+      "status": "pass",
+      "measured": {
+        "consoleErrors": [],
+        "errors": []
+      }
+    },
+    {
+      "id": "Q5",
+      "name": "禁用 JS 时静态兜底页显示 6 个 SVG 图形",
+      "status": "pass",
+      "measured": {
+        "svgCount": 6,
+        "cards": 6,
+        "noScriptNotice": true
+      }
+    },
+    {
+      "id": "Q6",
+      "name": "页面 data-duration 与 loaders.json 完全一致（数据源单一）",
+      "status": "pass",
+      "measured": {
+        "defMap": {
+          "orbit": 1200,
+          "pulse": 900,
+          "dash": 1500,
+          "wave": 800,
+          "spokes": 1000,
+          "sweep": 2000
+        },
+        "attrMap": {
+          "orbit": 1200,
+          "pulse": 900,
+          "dash": 1500,
+          "wave": 800,
+          "spokes": 1000,
+          "sweep": 2000
+        }
+      }
+    }
+  ]
+}
